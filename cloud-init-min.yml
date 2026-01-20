@@ -1,0 +1,5 @@
+#cloud-config
+runcmd:
+  - systemctl daemon-reload
+  - systemctl restart nginx || true
+  - pm2 resurrect || true
